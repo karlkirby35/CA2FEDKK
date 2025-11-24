@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { auth } from "../../api/firebase.jsx"; // your Firebase config
+import { auth } from "../../api/firebase.jsx";
 import { createUserWithEmailAndPassword } from "firebase/auth";
 
 const Register = () => {
